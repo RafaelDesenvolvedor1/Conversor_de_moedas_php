@@ -43,7 +43,7 @@
             </select>
             <br>
             <label for="valor">Valor a converter</label>
-            <input type="number" name="valor" value="1">
+            <input type="number" name="valor" value="1" step="0.01">
             <button type="submit">Enviar</button>
         </div>
         
